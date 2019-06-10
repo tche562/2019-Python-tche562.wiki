@@ -8,6 +8,7 @@ System implementation and architecture
 https://github.com/tche562/2019-Python-tche562/wiki/System-implementation-and-architecture
 
 Protocol Discussion
+https://github.com/tche562/2019-Python-tche562/wiki/Protocol-Discussion
 
 security of the network discussion 
 
