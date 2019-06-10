@@ -1,0 +1,6 @@
+
+
+The network protocol has many advantages. Firstly, The key pair is keeping changing or encrypted by the unique secret code and save it in the private data. So, it hard to get the key pair by large mounts of repeat. The changing key pair make sure the security of the account. Even hackers once get your private key by repeated trials, but a new key will generate when user login. The key his got will be useless — the second way using the private key stored in the private data. The private data has a unique password and encryption method. These formed double encryption for your accounts. Secondly, the signature can help the client to verify the identity of the message sender. Meanwhile, the encryption of message ensures the authenticity of the message. It decreases the possibility of the attacker pretends to be a legitimate user to send fake information or actively obtain information, which is often difficult for remote users to distinguish.
+
+
+The weakness of the protocol is here below. Firstly, the authentication and private data are saved inside the login server. Thus, if the login server was hacked, the data of all the clients will be leaked and result in all the system paralyze. 
