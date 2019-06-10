@@ -14,3 +14,4 @@ security of the network discussion
 https://github.com/tche562/2019-Python-tche562/wiki/security-of-the-network-discussion
 
 General discussion
+https://github.com/tche562/2019-Python-tche562/wiki/General-discussion
